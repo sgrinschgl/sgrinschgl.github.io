@@ -516,7 +516,8 @@ footer { flex: none; border-top: 1px solid var(--line); }
 
   .raised { padding-top: 16px; }   /* phone: 16px above the red bar (decided 2026-12-02) */
 
-  .uni-grid { gap: 40px; }                    /* Teaching: university cards stacked, same gap as Contact */
+  .uni-grid { gap: 48px; }                    /* phones: same 48px gap between cards as CV and Publications */
+  .uni-grid > .uni-card { margin-bottom: 0; } /* (the general card margin was adding up to 88px here) */
   .uni-card.faded { order: 1; }               /* phones: universities with a match for the chosen year move to the top (2026-12-08) */
 
   /* HOME: research-area tiles stack as full-width rows on phones */
@@ -524,7 +525,7 @@ footer { flex: none; border-top: 1px solid var(--line); }
   .prose a.area-tile { min-height: 0; padding: 0.75em 1em; }
 
   /* CONTACT: cards stacked, two tiles per row */
-  .contact-grid { gap: 40px; }                 /* doubled on phones (2026-12-02) */
+  .contact-grid { gap: 48px; }                 /* phones: same 48px gap between cards as CV and Publications */
   .contact main { padding-top: 28px; padding-bottom: 40px; }
   .contact h1 { font-size: 28px; margin-bottom: 24px; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
