@@ -314,8 +314,7 @@ html:has(body.cv) { scroll-behavior: smooth; }   /* index links glide to their s
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(20px, 3vw, 32px); align-items: start; }
 .contact .cv-sec { margin-bottom: 0; }
 /* Icons are shapes from Simple Icons / Tabler, coloured with the text colour (one calm colour) */
-.ico { display: inline-block; width: 18px; height: 18px; flex: none; background: currentColor;
-  -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.ico { display: inline-block; width: 18px; height: 18px; flex: none; }   /* icons are embedded in the pages (2026-12-16) and take the text colour */
 .c-ic { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); color: var(--text); }
 .c-line { display: flex; gap: 14px; align-items: flex-start; margin: 0 0 1em; font-size: var(--fs); line-height: 1.5; }
 .c-line > span:last-child { padding-top: calc((36px - 1.5em) / 2); }
@@ -342,7 +341,7 @@ html:has(body.cv) { scroll-behavior: smooth; }   /* index links glide to their s
 /* A short Bern-red bar above the title of every raised card (CV, Publications, Contact, and "Selected
    publications" on the Research Areas pages), so the start of each section catches the eye (chosen 2026-12-02). */
 .raised > h2::before,
-/* (Teaching: the bar sits on the card itself, above the badge + name row) */
+/* (Teaching: the bar sits on the card itself, above the university name) */
 .uni-card::before { content: ""; display: block; width: 24px; height: 3px; border-radius: 2px; background: var(--red); margin-bottom: 10px; }
 /* the bar takes the place of some top padding, so the title stays about where it was without the bar */
 .raised { padding-top: clamp(14px, 2vw, 24px); }
@@ -368,15 +367,6 @@ html:has(body.cv) { scroll-behavior: smooth; }   /* index links glide to their s
 .uni-head { display: flex; align-items: center; gap: 14px; margin-bottom: calc(var(--fs) * 1.5); }
 .uni-head h2 { margin: 0; }
 .uni-meta { margin: 2px 0 0; font-size: 14px; color: var(--text-2); }
-/* Initials badge in place of a logo: Bern in Bern red, Graz dark, Tübingen outlined */
-.uni-badge { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 13px; font-size: 15px; font-weight: 700; letter-spacing: -0.02em; }
-.b-red { background: var(--red); color: #fff; }
-.b-dark { background: var(--text); color: #fff; }
-.b-light { background: #fff; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
-/* University colours, taken from their logos (2026-12-08): Bern black, Graz yellow, Tübingen dark red */
-.b-bern { background: #111111; color: #fff; }
-.b-graz { background: #FFD500; color: #111111; }
-.b-tue  { background: #A51E37; color: #fff; }
 .teach-note { margin: clamp(28px, 4vh, 40px) 0 0; font-size: var(--fs); color: var(--text-2); }
 
 /* Year filter on the Teaching page: a row of chips; non-matching courses fade, matching terms get a red outline */
