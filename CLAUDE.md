@@ -61,7 +61,7 @@ Update the version number in **all** HTML files (`style.css?v=…` and `site.js?
 like `20270115a`. Otherwise phones keep showing the old design.
 
 ## Do not
-- Do not remove `<meta name="robots" content="noindex, nofollow">` unless Sandra says the site should
-  now appear in Google.
+- The site is meant to appear in Google: Sandra had the `<meta name="robots" content="noindex, nofollow">`
+  line removed from all pages on 2026-12-16. Don't add it back unless she asks.
 - Do not add tracking, analytics, cookies, forms or outside services without asking.
 - Do not change files outside this folder.
