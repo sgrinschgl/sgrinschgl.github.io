@@ -33,6 +33,20 @@ explain things in plain, friendly language, never ask her to type commands, and 
 The menu is repeated in every HTML file (laptop menu + phone menu). If a page is added, renamed or
 removed, update the menu in **all** pages.
 
+## Domain and Google (set up 2026-12-19)
+- The site is live at **https://sandragrinschgl.com** (the file `CNAME` holds the domain; don't delete or
+  change it). `sgrinschgl.github.io` and `www.` forward there.
+- The domain is registered at **WordPress.com**, which also manages its DNS. Its DNS has four A records
+  (185.199.108–111.153), a `www` CNAME to `sgrinschgl.github.io`, and a Google verification TXT record. The
+  old WordPress site (sandragrinschgl.wordpress.com) is set to private. If she asks about DNS, she must make
+  changes there herself; never tell her to "restore default records" there (that would switch the domain back
+  to WordPress).
+- Google Search Console is set up as a **Domain** property (sitemap submitted as the full URL
+  `https://sandragrinschgl.com/sitemap.xml`).
+- Every page has `<link rel="canonical" href="https://sandragrinschgl.com/…">` right after `<title>`
+  (the home page uses `https://sandragrinschgl.com/`). `sitemap.xml` lists all pages; `robots.txt` points to it.
+  **If a page is added, renamed or removed**, update its canonical line and `sitemap.xml` too.
+
 ## Keep the design consistent
 - **Reuse existing patterns.** To add something, copy an existing element of the same kind and change
   the text. Don't invent new styles unless she asks for a design change.
