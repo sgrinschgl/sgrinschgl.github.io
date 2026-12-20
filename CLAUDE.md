@@ -21,7 +21,7 @@ explain things in plain, friendly language, never ask her to type commands, and 
 | Page | File |
 |---|---|
 | Home | `index.html` |
-| Research Areas | `human-technology-interaction.html` (Human-Computer Interaction), `digital-transformation-higher-education.html` (added 2026-12-20, shown between the other two), `self-assessment-and-improvement.html` (replaced the Cognitive Enhancement and Metacognition pages on 2026-12-20) |
+| Research Areas | `human-technology-interaction.html` (Human-Computer Interaction), `digital-transformation-higher-education.html` (added 2026-12-20, shown between the other two), `self-assessment-and-improvement.html` (replaced the Cognitive Enhancement and Metacognition pages on 2026-12-20), `metascience-open-science.html` (added 2026-12-20, shown last) |
 | Teaching | `teaching.html` |
 | Curriculum Vitae | `cv.html` |
 | Publications and Presentations | `publications.html` |
