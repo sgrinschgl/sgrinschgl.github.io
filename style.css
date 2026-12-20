@@ -167,7 +167,7 @@ h1 {
 
 /* HOME: research areas as three tiles linking to their pages (option C, 2026-12-08): white, a straight Bern-red
    band along the top edge (clipped by the rounded corners), lift a little on hover; the whole tile is the link */
-.area-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: -0.2em 0 1.1em; }
+.area-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: -0.2em 0 1.1em; }
 .prose a.area-tile {
   position: relative; overflow: hidden;
   display: flex; align-items: center; min-height: 3.2em; padding: 0.7em 0.9em; border-radius: 12px;
