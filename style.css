@@ -187,21 +187,26 @@ h1 {
   line-height: 1.2;
   margin: 1.8em 0 0.8em;
 }
-/* Research questions as bullets, grouped by research area (chosen by Sandra 2026-12-20): questions on the left,
-   the area's tile (white, red band on top, red arrow) on the right; thin gray line between groups */
-.q-groups { margin: 0 0 1.8em; }
-.q-group {
-  display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 20px; align-items: center;
-  padding: 0.9em 0; border-top: 1px solid rgba(0, 0, 0, 0.08);
+/* Research questions as four cards, one per research area, 2 x 2 (option B, chosen by Sandra 2026-12-20):
+   white card with the Bern-red band on top, area name as a small red label, question(s) in bold,
+   "Read more →" at the bottom; the whole card is the link and lifts a little on hover */
+.area-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0 0 1.8em; }
+.prose a.area-card {
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column; gap: 0.6em; min-height: 150px; padding: 1.2em 1.3em 1.1em; border-radius: 16px;
+  background: #fff; color: var(--text); text-decoration: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: transform 200ms ease, box-shadow 200ms ease;
 }
-.q-group:first-child { border-top: 0; padding-top: 0; }
-.home .prose ul.q-list { margin: 0; }
-.home .prose ul.q-list li { margin-bottom: 0.55em; }
-.home .prose ul.q-list li:last-child { margin-bottom: 0; }
-.home .prose ul.q-list strong { font-weight: 600; }
-.q-group .area-tile { justify-content: space-between; gap: 0.6em; }
-.tile-arrow { flex: none; color: var(--red); font-weight: 600; transition: transform 200ms ease; }
-.q-group .area-tile:hover .tile-arrow { transform: translateX(3px); }
+.prose a.area-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--red); }
+.prose a.area-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1); }
+.prose a.area-card:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.area-card-label { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--red); line-height: 1.35; }
+.area-card-q { font-weight: 600; font-size: 1.05em; line-height: 1.35; }
+.area-card-more { margin-top: auto; font-size: 0.9em; font-weight: 500; color: var(--text-2); transition: color 150ms ease; }
+.area-card-more .arrow { display: inline-block; transition: transform 200ms ease; }
+.prose a.area-card:hover .area-card-more { color: var(--red); }
+.prose a.area-card:hover .area-card-more .arrow { transform: translateX(3px); }
 .home .prose ul.latest { margin: 0 0 1em; }
 
 /* ---------- TOPIC PAGES (one page per research area) ---------- */
@@ -553,7 +558,8 @@ footer { flex: none; border-top: 1px solid var(--line); }
   /* HOME: research-area tiles stack as full-width rows on phones */
   .area-tiles { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .prose a.area-tile { min-height: 0; padding: 0.75em 1em; }
-  .q-group { grid-template-columns: minmax(0, 1fr); gap: 10px; }   /* phones: the area tile sits below its questions */
+  .area-cards { grid-template-columns: minmax(0, 1fr); gap: 10px; }   /* phones: the four question cards stack */
+  .prose a.area-card { min-height: 0; }
 
   /* CONTACT: cards stacked, two tiles per row */
   .contact-grid { gap: 48px; }                 /* phones: same 48px gap between cards as CV and Publications */
