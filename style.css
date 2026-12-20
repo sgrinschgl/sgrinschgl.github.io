@@ -195,6 +195,20 @@ h1 {
 /* For an illustration on light gray instead of white (Metacognition: 231/255): brighten it so its
    background becomes white first, then "multiply" makes it disappear into the page */
 .topic-img.lift img { filter: brightness(1.11); }
+/* Topic page without an image (Human-Computer Interaction, 2026-12-20): title centred, text as one
+   centred column of comfortable reading width; short subheadings between the paragraphs */
+h1.solo-title { text-align: center; }
+.topic-top.solo { display: block; max-width: 760px; margin: 0 auto; }
+.prose h2.topic-sub {
+  font-size: calc(var(--fs) * 1.1);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin: 1.7em 0 0.45em;
+}
+/* "Media reports" inside the Selected publications card: same heading style as "Selected publications",
+   with space above it (Sandra, 2026-12-20) */
+.pubs h2.pubs-next { margin-top: calc(var(--fs) * 2.2); }
 /* "Selected publications": bold and a little larger than body text, so the section stands out */
 .pubs { margin-top: clamp(40px, 7vh, 72px); }
 /* Raised block in the SAME gray as the page; only a soft shadow makes it pop up
