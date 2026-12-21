@@ -412,7 +412,7 @@ html:has(body.cv) { scroll-behavior: smooth; }   /* index links glide to their s
 .uni-head h2 { margin: 0; }
 .uni-meta { margin: 2px 0 0; font-size: 14px; color: var(--text-2); }
 /* Teaching materials note: at the top of the Teaching page, in Bern red so it stands out (2026-12-20) */
-.teach-note { margin: calc(var(--fs) * -0.6) 0 calc(var(--fs) * 1.6); font-size: var(--fs); font-weight: 600; color: var(--red); }
+.teach-note { margin: clamp(28px, 5vh, 44px) 0 0; font-size: var(--fs); font-weight: 600; color: var(--red); }
 
 /* Year filter on the Teaching page: a row of chips; non-matching courses fade, matching terms get a red outline */
 .year-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: calc(var(--fs) * -0.6) 0 clamp(28px, 5vh, 44px); }
